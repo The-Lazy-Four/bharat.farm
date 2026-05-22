@@ -248,7 +248,7 @@
             <button class="close-modal-btn"
                 style="position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 1.5rem; color: var(--text-muted); cursor: pointer;"
                 onclick="closeLanguageModal()"><i class="fas fa-times"></i></button>
-            <h2><i class="fas fa-globe"></i> Select Language</h2>
+            <h2><i class="fas fa-globe"></i> <span data-i18n="select_language">Select Language</span></h2>
             <p>Choose your preferred language / अपनी भाषा चुनें / আপনার ভাষা নির্বাচন করুন</p>
             <div class="language-options">
                 <div class="language-btn" onclick="selectLanguage('en')">
@@ -566,7 +566,7 @@
                                     id="dashWeatherStatus">32°C</span>
                                 <span class="dash-float-status" id="dashWeatherSafety" data-i18n="safe_farming">SAFE</span>
                             </div>
-                            <p>Real-time hyper-local weather tracking to protect your yield.</p>
+                            <p data-i18n="dash_weather_desc">Real-time hyper-local weather tracking to protect your yield.</p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('weather')">
                                 <i class="fas fa-cloud-sun-rain"></i> <span data-i18n="get_weather">View Forecast</span>
                             </button>
@@ -670,11 +670,11 @@
                     <!-- Crop Health Wiki -->
                     <div class="dash-feature-card dash-card-wiki" onclick="showSection('wiki')">
                         <div class="dash-feature-text">
-                            <h3><i class="fas fa-book-medical"></i> <span id="dashCwTitle">Crop Health Wiki</span></h3>
-                            <p id="dashCwDesc">AI-powered encyclopedia for plant diseases, pests, and soil health.</p>
+                            <h3><i class="fas fa-book-medical"></i> <span id="dashCwTitle" data-i18n="dash_wiki_title">Crop Health Wiki</span></h3>
+                            <p id="dashCwDesc" data-i18n="dash_wiki_desc">AI-powered encyclopedia for plant diseases, pests, and soil health.</p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('wiki')"
                                 id="dashCwBtn">
-                                <i class="fas fa-book-open"></i> <span id="dashCwCtaLabel">Open Wiki</span>
+                                <i class="fas fa-book-open"></i> <span id="dashCwCtaLabel" data-i18n="open_wiki">Open Wiki</span>
                             </button>
                         </div>
                     </div>
@@ -746,7 +746,7 @@
                 <div class="card mt-lg" id="farmingSessionCard" style="display: none;">
                     <div class="card-header">
                         <i class="fas fa-tractor"></i>
-                        <h2>Current Farming Session</h2>
+                        <h2 data-i18n="current_session">Current Farming Session</h2>
                     </div>
                     <div class="session-dashboard">
                         <div class="session-header">
@@ -1008,8 +1008,8 @@
         </button>
         <div class="schemes-container">
             <div class="schemes-header">
-                <h2><i class="fas fa-landmark" style="color: var(--primary);"></i> Scheme Matchmaker</h2>
-                <p>Find government agricultural schemes you are eligible for</p>
+                <h2><i class="fas fa-landmark" style="color: var(--primary);"></i> <span data-i18n="schemes_title">Scheme Matchmaker</span></h2>
+                <p data-i18n="schemes_subtitle">Find government agricultural schemes you are eligible for</p>
             </div>
 
             <div id="schemesWizard" class="schemes-wizard">
@@ -1021,48 +1021,48 @@
 
                 <!-- Step 1: Land -->
                 <div id="schemeStep1" class="wizard-step active">
-                    <h3 class="step-title"><i class="fas fa-map"></i> Land Details</h3>
+                    <h3 class="step-title"><i class="fas fa-map"></i> <span data-i18n="schemes_step1_title">Land Details</span></h3>
                     <div class="schemes-form-group">
-                        <label>How much cultivable land do you own? (in Acres)</label>
-                        <input type="number" id="schemeLandSize" placeholder="e.g. 2.5" min="0" step="0.1">
-                        <small style="color: var(--text-muted); margin-top: 5px; display: block;">Enter 0 if you are a
+                        <label data-i18n="schemes_step1_label">How much cultivable land do you own? (in Acres)</label>
+                        <input type="number" id="schemeLandSize" data-i18n="schemes_step1_placeholder" placeholder="e.g. 2.5" min="0" step="0.1">
+                        <small style="color: var(--text-muted); margin-top: 5px; display: block;" data-i18n="schemes_step1_note">Enter 0 if you are a
                             landless farmer or sharecropper.</small>
                     </div>
                     <div class="wizard-actions" style="justify-content: flex-end;">
-                        <button class="btn-wizard btn-next" onclick="nextSchemesStep()">Next <i
+                        <button class="btn-wizard btn-next" onclick="nextSchemesStep()"><span data-i18n="schemes_next">Next</span> <i
                                 class="fas fa-arrow-right"></i></button>
                     </div>
                 </div>
 
                 <!-- Step 2: Location -->
                 <div id="schemeStep2" class="wizard-step">
-                    <h3 class="step-title"><i class="fas fa-map-marker-alt"></i> Location</h3>
+                    <h3 class="step-title"><i class="fas fa-map-marker-alt"></i> <span data-i18n="schemes_step2_title">Location</span></h3>
                     <div class="schemes-form-group">
-                        <label>State</label>
+                        <label data-i18n="schemes_step2_label">State</label>
                         <select id="schemeStateSelect">
-                            <option value="" disabled selected>Select State</option>
+                            <option value="" disabled selected data-i18n="schemes_step2_placeholder">Select State</option>
                         </select>
                     </div>
                     <div class="wizard-actions">
                         <button class="btn-wizard btn-prev" onclick="prevSchemesStep()"><i
-                                class="fas fa-arrow-left"></i> Back</button>
-                        <button class="btn-wizard btn-next" onclick="nextSchemesStep()">Next <i
+                                class="fas fa-arrow-left"></i> <span data-i18n="schemes_prev">Back</span></button>
+                        <button class="btn-wizard btn-next" onclick="nextSchemesStep()"><span data-i18n="schemes_next">Next</span> <i
                                 class="fas fa-arrow-right"></i></button>
                     </div>
                 </div>
 
                 <!-- Step 3: Crop -->
                 <div id="schemeStep3" class="wizard-step">
-                    <h3 class="step-title"><i class="fas fa-seedling"></i> Crop Information</h3>
+                    <h3 class="step-title"><i class="fas fa-seedling"></i> <span data-i18n="schemes_step3_title">Crop Information</span></h3>
                     <div class="schemes-form-group">
-                        <label>What is your primary crop? (Optional)</label>
-                        <input type="text" id="schemeCropSelect" placeholder="e.g. Rice, Wheat, Potato">
+                        <label data-i18n="schemes_step3_label">What is your primary crop? (Optional)</label>
+                        <input type="text" id="schemeCropSelect" data-i18n="schemes_step3_placeholder" placeholder="e.g. Rice, Wheat, Potato">
                     </div>
                     <div class="wizard-actions">
                         <button class="btn-wizard btn-prev" onclick="prevSchemesStep()"><i
-                                class="fas fa-arrow-left"></i> Back</button>
+                                class="fas fa-arrow-left"></i> <span data-i18n="schemes_prev">Back</span></button>
                         <button class="btn-wizard btn-next" onclick="submitSchemesForm()"><i class="fas fa-search"></i>
-                            Find Schemes</button>
+                            <span data-i18n="schemes_find">Find Schemes</span></button>
                     </div>
                 </div>
             </div>
@@ -1070,7 +1070,7 @@
             <!-- Loader -->
             <div id="schemesLoader" class="schemes-loader">
                 <div class="spinner-wrap"></div>
-                <h3 id="schemesLoaderTitle">Searching...</h3>
+                <h3 id="schemesLoaderTitle" data-i18n="schemes_finding">Searching...</h3>
                 <p style="color: var(--text-secondary); display: none;" id="schemesLoaderMsg"></p>
                 <div class="loader-ai-dots" style="margin-top: 12px;">
                     <span></span><span></span><span></span>
@@ -1081,17 +1081,17 @@
             <!-- Results Dashboard -->
             <div id="schemesResults" class="schemes-results">
                 <div class="results-header">
-                    <h3><i class="fas fa-clipboard-check" style="color: var(--primary);"></i> Eligible Schemes</h3>
+                    <h3><i class="fas fa-clipboard-check" style="color: var(--primary);"></i> <span data-i18n="schemes_eligible">Eligible Schemes</span></h3>
                     <span id="matchedCount"
                         style="background: rgba(76,175,80,0.1); color: var(--primary); padding: 5px 15px; border-radius: 20px; font-weight: 600;">0
-                        Matched</span>
+                        <span data-i18n="schemes_matched">Matched</span></span>
                 </div>
                 <div id="schemesGrid" class="results-grid">
                     <!-- Cards inserted via JS -->
                 </div>
                 <div style="text-align: center; margin-top: 30px;">
                     <button class="btn btn-outline" style="padding: 10px 20px; font-weight: 600;"
-                        onclick="resetSchemesForm()"><i class="fas fa-redo"></i> Check Another Profile</button>
+                        onclick="resetSchemesForm()"><i class="fas fa-redo"></i> <span data-i18n="schemes_back">Check Another Profile</span></button>
                 </div>
             </div>
         </div>
@@ -1105,14 +1105,14 @@
         <div class="cart-header">
             <div class="cart-header-left">
                 <i class="fas fa-shopping-cart"></i>
-                <h3>My Cart</h3>
+                <h3 data-i18n="my_cart">My Cart</h3>
             </div>
             <button class="cart-close-btn" onclick="closeCartDrawer()"><i class="fas fa-times"></i></button>
         </div>
         <div class="cart-body" id="cartBody">
             <div class="cart-empty">
                 <i class="fas fa-shopping-basket"></i>
-                <h3>Your cart is empty</h3>
+                <h3 data-i18n="cart_empty">Your cart is empty</h3>
                 <p>Add items from the marketplace to begin</p>
             </div>
         </div>
@@ -1131,7 +1131,7 @@
     <div class="checkout-modal-overlay" id="checkoutModal" style="display:none;">
         <div class="checkout-modal">
             <div class="checkout-header">
-                <h2><i class="fas fa-lock"></i> Secure Checkout</h2>
+                <h2><i class="fas fa-lock"></i> <span data-i18n="secure_checkout">Secure Checkout</span></h2>
                 <button class="cart-close-btn" onclick="closeCheckout()"><i class="fas fa-times"></i></button>
             </div>
             <div class="checkout-body" id="checkoutBody">
@@ -1233,7 +1233,7 @@
             <!-- Statistics -->
             <div class="card">
                 <div class="card-header"><i class="fas fa-chart-bar"></i>
-                    <h2>Farming Statistics</h2>
+                    <h2 data-i18n="farming_statistics">Farming Statistics</h2>
                 </div>
                 <div class="stats-grid">
                     <div class="stat-box">
@@ -1265,7 +1265,7 @@
                     style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
                     <div>
                         <i class="fas fa-history"></i>
-                        <h2 style="display: inline-block; margin: 0; margin-left: 8px;">Farming History</h2>
+                        <h2 style="display: inline-block; margin: 0; margin-left: 8px;" data-i18n="farming_history">Farming History</h2>
                     </div>
                     <button class="btn btn-primary" onclick="exportActivityPDF()"
                         style="border-radius: 20px; font-weight: 600; font-size: 0.9rem; padding: 6px 16px;">
@@ -1290,15 +1290,15 @@
             <!-- User Preferences -->
             <div class="card">
                 <div class="card-header"><i class="fas fa-cog"></i>
-                    <h2>Preferences</h2>
+                    <h2 data-i18n="preferences_title">Preferences</h2>
                 </div>
                 <div class="preferences-grid">
                     <div class="preference-item">
-                        <h4><i class="fas fa-seedling"></i> Preferred Crops</h4>
+                        <h4><i class="fas fa-seedling"></i> <span data-i18n="preferred_crops">Preferred Crops</span></h4>
                         <p class="preference-value" id="prefCrops">None selected</p>
                     </div>
                     <div class="preference-item">
-                        <h4><i class="fas fa-ruler-combined"></i> Land Size</h4>
+                        <h4><i class="fas fa-ruler-combined"></i> <span data-i18n="land_size">Land Size</span></h4>
                         <p class="preference-value" id="prefLandSize">Not set</p>
                     </div>
                 </div>
@@ -1313,23 +1313,23 @@
         </button>
         <div class="card">
             <div class="card-header"><i class="fas fa-leaf"></i>
-                <h2>Leaf Disease Scanner</h2>
+                <h2 data-i18n="leaf_disease_scanner">Leaf Disease Scanner</h2>
             </div>
-            <p style="color: var(--text-muted); margin-bottom: var(--spacing-md);">Upload or capture a photo of
+            <p style="color: var(--text-muted); margin-bottom: var(--spacing-md);" data-i18n="scanner_full_desc">Upload or capture a photo of
                 any plant leaf to detect diseases and get fertilizer recommendations.</p>
 
             <div class="scanner-container">
                 <div class="scanner-box" id="scannerBox" onclick="document.getElementById('fileInput').click()">
                     <i class="fas fa-cloud-upload-alt"></i>
-                    <h3>Upload Leaf Image</h3>
-                    <p>Click to upload or drag and drop an image</p>
-                    <p style="margin-top: var(--spacing-sm); font-size: 0.85rem;">Supports: JPG, PNG, WEBP</p>
+                    <h3 data-i18n="upload_leaf">Upload Leaf Image</h3>
+                    <p data-i18n="click_upload">Click to upload or drag and drop an image</p>
+                    <p style="margin-top: var(--spacing-sm); font-size: 0.85rem;" data-i18n="supports_formats">Supports: JPG, PNG, WEBP</p>
                 </div>
                 <input type="file" id="fileInput" accept="image/*" style="display: none;"
                     onchange="handleLeafUpload(event)">
 
                 <button class="camera-btn" onclick="openCamera()">
-                    <i class="fas fa-camera"></i> Open Camera
+                    <i class="fas fa-camera"></i> <span data-i18n="open_camera">Open Camera</span>
                 </button>
 
                 <!-- CAMERA MODAL -->
@@ -1340,7 +1340,7 @@
                         <button class="close-modal-btn" onclick="closeCamera()"
                             style="position: absolute; right: 15px; top: 15px; background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #555;"><i
                                 class="fas fa-times"></i></button>
-                        <h3 style="margin-bottom: 15px;"><i class="fas fa-camera"></i> Take Photo</h3>
+                        <h3 style="margin-bottom: 15px;"><i class="fas fa-camera"></i> <span data-i18n="take_photo_title">Take Photo</span></h3>
 
                         <div class="video-container"
                             style="position: relative; width: 100%; border-radius: 8px; overflow: hidden; background: #000; margin-bottom: 15px; min-height: 300px;">
@@ -1351,15 +1351,15 @@
 
                         <div class="camera-actions" style="display: flex; gap: 10px; justify-content: center;">
                             <button id="captureBtn" class="btn btn-primary" onclick="capturePhoto()">
-                                <i class="fas fa-camera"></i> Capture
+                                <i class="fas fa-camera"></i> <span data-i18n="capture_btn">Capture</span>
                             </button>
                             <button id="retakeBtn" class="btn btn-outline" style="display: none;"
                                 onclick="retakePhoto()">
-                                <i class="fas fa-redo"></i> Retake
+                                <i class="fas fa-redo"></i> <span data-i18n="retake_btn">Retake</span>
                             </button>
                             <button id="usePhotoBtn" class="btn btn-primary glow-effect"
                                 style="display: none; background-color: var(--success);" onclick="usePhoto()">
-                                <i class="fas fa-check"></i> Use Photo
+                                <i class="fas fa-check"></i> <span data-i18n="use_photo_btn">Use Photo</span>
                             </button>
                         </div>
                     </div>
@@ -1371,26 +1371,26 @@
 
                 <button id="analyzeBtn" class="btn btn-primary btn-lg"
                     style="display: none; margin-top: var(--spacing-md);" onclick="analyzeLeaf()">
-                    <i class="fas fa-search"></i> Analyze Leaf
+                    <i class="fas fa-search"></i> <span data-i18n="analyze_leaf">Analyze Leaf</span>
                 </button>
 
                 <div id="scanLoading" class="hidden">
                     <div class="spinner"></div>
-                    <p class="text-center">Analyzing leaf image...</p>
+                    <p class="text-center" data-i18n="analyzing_leaf">Analyzing leaf image...</p>
                 </div>
 
                 <div id="scanResult" class="scan-result" style="display: none;">
                     <h3 style="margin-bottom: var(--spacing-md);"><i class="fas fa-clipboard-check"></i>
-                        Analysis Result</h3>
+                        <span data-i18n="analysis_result">Analysis Result</span></h3>
                     <div class="disease-badge" id="diseaseStatus">Healthy</div>
-                    <h4 id="diseaseName" style="font-size: 1.3rem; margin-bottom: var(--spacing-sm);">Plant
+                    <h4 id="diseaseName" style="font-size: 1.3rem; margin-bottom: var(--spacing-sm);" data-i18n="plant_status">Plant
                         Status</h4>
                     <p id="diseaseDescription" style="color: var(--text-secondary); margin-bottom: var(--spacing-md);">
                         Description will
                         appear here.</p>
 
-                    <h4 style="margin-bottom: var(--spacing-sm);"><i class="fas fa-flask"></i> Recommended
-                        Fertilizers</h4>
+                    <h4 style="margin-bottom: var(--spacing-sm);"><i class="fas fa-flask"></i> <span data-i18n="recommended_fertilizers">Recommended
+                        Fertilizers</span></h4>
                     <div class="recommendation-list" id="fertilizerRecommendations"></div>
 
                     <h4 style="margin-top: var(--spacing-md); margin-bottom: var(--spacing-sm);"><i
@@ -1408,19 +1408,19 @@
         </button>
         <div class="card">
             <div class="card-header"><i class="fas fa-map-marker-alt"></i>
-                <h2>Enter Your Location</h2>
+                <h2 data-i18n="enter_location">Enter Your Location</h2>
             </div>
             <div class="location-input">
-                <input type="text" id="locationInput" placeholder="Enter village or city name" value="">
+                <input type="text" id="locationInput" placeholder="Enter village or city name" data-i18n="enter_village_city" value="">
                 <button class="btn btn-primary btn-lg" onclick="fetchWeather()" style="border-radius: 8px;">
-                    <i class="fas fa-search"></i> Get Weather
+                    <i class="fas fa-search"></i> <span data-i18n="get_weather">Get Weather</span>
                 </button>
                 <button id="weatherRefreshBtn" class="btn btn-outline btn-lg weather-refresh-btn"
                     onclick="fetchWeather({ force: true })" style="border-radius: 8px;">
-                    <i class="fas fa-rotate-right"></i> Refresh
+                    <i class="fas fa-rotate-right"></i> <span data-i18n="refresh_btn">Refresh</span>
                 </button>
             </div>
-            <p id="weatherOfflineNote" class="weather-offline-note hidden"><i class="fas fa-wifi"></i> You are offline.
+            <p id="weatherOfflineNote" class="weather-offline-note hidden" data-i18n="offline_note"><i class="fas fa-wifi"></i> You are offline.
                 Cached weather will be shown when available.</p>
             <p id="weatherError" class="weather-error-banner hidden"></p>
         </div>
@@ -1433,7 +1433,7 @@
                 <div class="weather-skeleton-card weather-skeleton-shimmer"></div>
                 <div class="weather-skeleton-card weather-skeleton-shimmer"></div>
             </div>
-            <p class="text-center">Fetching weather data...</p>
+            <p class="text-center" data-i18n="fetching_weather">Fetching weather data...</p>
         </div>
 
         <div id="weatherContent">
@@ -1447,19 +1447,19 @@
 
             <div class="weather-details">
                 <div class="weather-detail-card"><i class="fas fa-tint"></i>
-                    <div class="label">Rain Probability</div>
+                    <div class="label" data-i18n="rain_probability">Rain Probability</div>
                     <div class="value"><span id="rainProbability">25</span>%</div>
                 </div>
                 <div class="weather-detail-card"><i class="fas fa-water"></i>
-                    <div class="label">Humidity</div>
+                    <div class="label" data-i18n="humidity_label">Humidity</div>
                     <div class="value"><span id="humidity">45</span>%</div>
                 </div>
                 <div class="weather-detail-card"><i class="fas fa-wind"></i>
-                    <div class="label">Wind Speed</div>
+                    <div class="label" data-i18n="wind_speed_label">Wind Speed</div>
                     <div class="value"><span id="windSpeed">12</span> km/h</div>
                 </div>
                 <div class="weather-detail-card"><i class="fas fa-eye"></i>
-                    <div class="label">Visibility</div>
+                    <div class="label" data-i18n="visibility_label">Visibility</div>
                     <div class="value"><span id="visibility">10</span> km</div>
                 </div>
             </div>
@@ -1467,8 +1467,8 @@
             <div class="weather-alert safe" id="weatherAlert">
                 <i class="fas fa-check-circle"></i>
                 <div>
-                    <h3>SAFE for Farming Activities</h3>
-                    <p>Weather conditions are suitable for farming activities.</p>
+                    <h3 data-i18n="safe_farming_title">SAFE for Farming Activities</h3>
+                    <p data-i18n="weather_suitable">Weather conditions are suitable for farming activities.</p>
                 </div>
             </div>
 
@@ -1498,10 +1498,10 @@
                 style="display:none; margin-top:1rem; padding:1rem 1.2rem; background:linear-gradient(135deg,#e3f2fd,#f0f9ff); border-radius:12px; border-left:4px solid #0288d1;">
                 <div
                     style="font-size:0.75rem; color:#0277bd; font-weight:700; margin-bottom:6px; text-transform:uppercase; letter-spacing:0.5px;">
-                    <i class="fas fa-robot"></i> AI Farming Advice
+                    <i class="fas fa-robot"></i> <span data-i18n="ai_farming_advice">AI Farming Advice</span>
                 </div>
                 <div id="weatherAIText" style="font-size:0.875rem; color:#333; line-height:1.6;">
-                    <span style="color:#999;"><i class="fas fa-spinner fa-spin"></i> Generating advice...</span>
+                    <span style="color:#999;"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="generating_advice">Generating advice...</span></span>
                 </div>
             </div>
         </div>
@@ -1526,7 +1526,7 @@
                         oninput="debounceSearch()">
                 </div>
                 <div class="category-filters">
-                    <button class="filter-btn active" data-category="all" onclick="filterCrops('all')" data-i18n="cat_all">All</button>
+                    <button class="filter-btn active" data-category="all" onclick="filterCrops('all')" data-i18n="cat_all" data-i18n="all_wiki">All</button>
                     <button class="filter-btn" data-category="cereal" onclick="filterCrops('cereal')" data-i18n="cat_cereal">Cereal</button>
                     <button class="filter-btn" data-category="vegetable"
                         onclick="filterCrops('vegetable')" data-i18n="cat_vegetable">Vegetable</button>
@@ -1552,31 +1552,31 @@
 
         <!-- Pagination -->
         <div id="cropPagination" class="pagination-container hidden">
-            <button class="btn btn-outline" id="prevPageBtn" onclick="changePage(-1)">Previous</button>
+            <button class="btn btn-outline" id="prevPageBtn" onclick="changePage(-1)" data-i18n="prev_page">Previous</button>
             <span id="currentPage">Page 1</span>
-            <button class="btn btn-outline" id="nextPageBtn" onclick="changePage(1)">Next</button>
+            <button class="btn btn-outline" id="nextPageBtn" onclick="changePage(1)" data-i18n="next_page">Next</button>
         </div>
         <div class="crop-info" id="cropInfo">
             <div class="card">
                 <div class="card-header"><i class="fas fa-info-circle"></i>
-                    <h2>Crop Information: <span id="selectedCropName">-</span></h2>
+                    <h2><span data-i18n="crop_info_label">Crop Information</span>: <span id="selectedCropName">-</span></h2>
                 </div>
                 <div class="info-grid">
                     <div class="info-item"><i class="fas fa-microscope"></i>
                         <div class="info-content">
-                            <h4>Scientific Name</h4>
+                            <h4 data-i18n="scientific_name">Scientific Name</h4>
                             <p id="cropScientificName">-</p>
                         </div>
                     </div>
                     <div class="info-item"><i class="fas fa-cloud-sun"></i>
                         <div class="info-content">
-                            <h4>Climate Requirement</h4>
+                            <h4 data-i18n="climate_req">Climate Requirement</h4>
                             <p id="cropClimate">-</p>
                         </div>
                     </div>
                     <div class="info-item"><i class="fas fa-mountain"></i>
                         <div class="info-content">
-                            <h4>Soil Type</h4>
+                            <h4 data-i18n="soil_type">Soil Type</h4>
                             <p id="cropSoil">-</p>
                         </div>
                     </div>
@@ -1608,8 +1608,7 @@
                         <i class="fas fa-robot"></i> <span data-i18n="ai_insights">AI Growing Insights</span>
                     </div>
                     <div id="cropAIText" style="font-size:0.875rem; color:var(--text-primary); line-height:1.7;">
-                        <span style="color:var(--text-muted);"><i class="fas fa-spinner fa-spin"></i> Generating
-                            AI insights...</span>
+                        <span style="color:var(--text-muted);"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="generating_insights">Generating AI insights...</span></span>
                     </div>
                 </div>
 
@@ -1638,7 +1637,7 @@
                     included.</span></p>
 
                 <div class="form-group">
-                    <label><i class="fas fa-leaf"></i> Select Crop</label>
+                    <label><i class="fas fa-leaf"></i> <span data-i18n="select_crop">Select Crop</span></label>
                     <input type="text" id="calcCrop" list="calcCropList" placeholder="-- Search or Type a crop --"
                         style="width:100%; padding: var(--spacing-sm); border: 2px solid var(--border-color); border-radius: var(--border-radius-sm); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary);"
                         autocomplete="off">
@@ -1680,11 +1679,11 @@
                 </div>
 
                 <div class="form-group">
-                    <label><i class="fas fa-ruler-combined"></i> Select Land Unit</label>
+                    <label><i class="fas fa-ruler-combined"></i> <span data-i18n="select_land_unit">Select Land Unit</span></label>
                     <div class="land-unit-selector">
-                        <button type="button" class="land-unit-btn active" onclick="setLandUnit('acre')">Acre</button>
-                        <button type="button" class="land-unit-btn" onclick="setLandUnit('bigha')">Bigha</button>
-                        <button type="button" class="land-unit-btn" onclick="setLandUnit('katha')">Katha</button>
+                        <button type="button" class="land-unit-btn active" onclick="setLandUnit('acre')" data-i18n="acre_unit">Acre</button>
+                        <button type="button" class="land-unit-btn" onclick="setLandUnit('bigha')" data-i18n="bigha_unit">Bigha</button>
+                        <button type="button" class="land-unit-btn" onclick="setLandUnit('katha')" data-i18n="katha_unit">Katha</button>
                     </div>
                     <div class="unit-conversion">
                         <i class="fas fa-info-circle"></i> 1 Bigha = 20 Katha | 1 Bigha ≈ 0.62 Acre | 1 Acre ≈
@@ -1693,7 +1692,7 @@
                 </div>
 
                 <div class="form-group">
-                    <label><i class="fas fa-expand"></i> Land Size (<span id="landUnitLabel">Acres</span>)</label>
+                    <label><i class="fas fa-expand"></i> <span data-i18n="land_size">Land Size</span> (<span id="landUnitLabel">Acres</span>)</label>
                     <input type="number" id="landSize" placeholder="Enter land size" min="0.1" step="0.1" value="1"
                         style="width:100%; padding: var(--spacing-sm); border: 2px solid var(--border-color); border-radius: var(--border-radius-sm); font-size: 1rem; background: var(--bg-secondary); color: var(--text-primary);">
                     <span id="landConversion"
@@ -1702,12 +1701,12 @@
                 </div>
 
                 <button class="btn btn-primary btn-lg btn-block" onclick="calculateCosts()"><i
-                        class="fas fa-calculator"></i> Calculate Total Cost</button>
+                        class="fas fa-calculator"></i> <span data-i18n="calculate_total_cost">Calculate Total Cost</span></button>
             </div>
 
             <div class="card">
                 <div class="card-header"><i class="fas fa-receipt"></i>
-                    <h2>Cost Breakdown</h2>
+                    <h2 data-i18n="cost_breakdown">Cost Breakdown</h2>
                 </div>
                 <div class="results-container" id="calcResults">
                     <div class="result-card">
@@ -1728,7 +1727,7 @@
                         <div class="result-value" id="fertCost">-</div>
                     </div>
                     <div class="total-card">
-                        <h3><i class="fas fa-coins"></i> TOTAL FARMING INPUT COST</h3>
+                        <h3><i class="fas fa-coins"></i> <span data-i18n="total_farming_input">TOTAL FARMING INPUT COST</span></h3>
                         <div class="total-value" id="totalCost">-</div>
                     </div>
                 </div>
@@ -1737,13 +1736,13 @@
 
         <div class="card mt-lg">
             <div class="card-header"><i class="fas fa-chart-line"></i>
-                <h2>Revenue Prediction</h2>
+                <h2 data-i18n="revenue_prediction">Revenue Prediction</h2>
             </div>
             <div class="revenue-card">
                 <div class="revenue-icon"><i class="fas fa-coins"></i></div>
-                <h3>Expected Revenue</h3>
+                <h3 data-i18n="expected_revenue">Expected Revenue</h3>
                 <div class="revenue-value" id="expectedRevenue">-</div>
-                <p id="revenueExplanation">Select a crop and enter land size to see your expected revenue.</p>
+                <p id="revenueExplanation" data-i18n="revenue_explanation">Select a crop and enter land size to see your expected revenue.</p>
             </div>
             <div class="revenue-breakdown">
                 <div class="breakdown-item"><i class="fas fa-weight-hanging"></i>
@@ -1769,15 +1768,15 @@
         </button>
         <div class="card">
             <div class="roadmap-header">
-                <h2><i class="fas fa-road"></i> Farming Activity Roadmap</h2>
-                <p id="roadmapCropName">Select a crop to view the detailed activity schedule</p>
+                <h2><i class="fas fa-road"></i> <span data-i18n="farming_activity_roadmap">Farming Activity Roadmap</span></h2>
+                <p id="roadmapCropName" data-i18n="select_crop_schedule">Select a crop to view the detailed activity schedule</p>
             </div>
             <div id="noRoadmap" class="text-center">
                 <i class="fas fa-seedling" style="font-size: 4rem; color: var(--primary); opacity: 0.3;"></i>
-                <p style="margin-top: var(--spacing-md); color: var(--text-muted);">Please select a crop first.
+                <p style="margin-top: var(--spacing-md); color: var(--text-muted);" data-i18n="please_select_first">Please select a crop first.
                 </p>
                 <button class="btn btn-primary btn-lg mt-lg" onclick="showSection('crops')"><i class="fas fa-leaf"></i>
-                    Select a Crop</button>
+                    <span data-i18n="select_a_crop_btn">Select a Crop</span></button>
             </div>
             <div class="timeline" id="roadmapTimeline" style="display: none;"></div>
         </div>
@@ -1793,9 +1792,9 @@
             <div class="wiki-hero-bg"></div>
             <div class="wiki-hero-overlay"></div>
             <div class="wiki-hero-content">
-                <div class="ai-branding-badge"><i class="fas fa-brain"></i> AI-Powered Knowledge Base</div>
-                <h2>Crop Health Wiki</h2>
-                <p>Comprehensive knowledge base for plant diseases, pests, and soil health</p>
+                <div class="ai-branding-badge"><i class="fas fa-brain"></i> <span data-i18n="ai_knowledge_base">AI-Powered Knowledge Base</span></div>
+                <h2 data-i18n="crop_health_wiki">Crop Health Wiki</h2>
+                <p data-i18n="wiki_desc">Comprehensive knowledge base for plant diseases, pests, and soil health</p>
             </div>
         </div>
 
@@ -1803,21 +1802,21 @@
             <div class="wiki-controls-refined">
                 <div class="search-wrapper">
                     <i class="fas fa-search"></i>
-                    <input type="text" id="wikiSearch" placeholder="Search diseases, crops..."
+                    <input type="text" id="wikiSearch" placeholder="Search diseases, crops..." data-i18n="search_diseases_crops"
                         onkeyup="searchWiki(this.value)">
                 </div>
                 <div class="category-chips-container" id="wikiCategories">
                     <button class="chip active" onclick="filterWiki('all', this)">All</button>
                     <button class="chip" onclick="filterWiki('plant', this)"><i class="fas fa-seedling"></i>
-                        Plant</button>
-                    <button class="chip" onclick="filterWiki('pest', this)"><i class="fas fa-bug"></i> Pest</button>
-                    <button class="chip" onclick="filterWiki('soil', this)"><i class="fas fa-water"></i> Soil</button>
+                        <span data-i18n="plant_wiki">Plant</span></button>
+                    <button class="chip" onclick="filterWiki('pest', this)"><i class="fas fa-bug"></i> <span data-i18n="pest_wiki">Pest</span></button>
+                    <button class="chip" onclick="filterWiki('soil', this)"><i class="fas fa-water"></i> <span data-i18n="soil_wiki">Soil</span></button>
                 </div>
             </div>
         </div>
 
         <div class="wiki-grid" id="wikiGrid">
-            <div class="wiki-loading"><i class="fas fa-spinner fa-spin"></i> Loading disease database...</div>
+            <div class="wiki-loading"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="loading_disease_db">Loading disease database...</span></div>
         </div>
     </section>
 
@@ -1828,7 +1827,7 @@
         </button>
         <div class="card">
             <div class="card-header"><i class="fas fa-bell"></i>
-                <h2>Notifications & Alerts</h2>
+                <h2 data-i18n="notifications">Notifications & Alerts</h2>
             </div>
             <div class="notification-list" id="notificationList"></div>
         </div>
@@ -1839,50 +1838,50 @@
         <div class="footer-container">
             <div class="footer-brand">
                 <h2>Bharat <span>Farm</span></h2>
-                <p>Intelligent Smart Farming platform empowering Indian farmers with AI-driven crop insights, disease
+                <p data-i18n="footer_brand_desc">Intelligent Smart Farming platform empowering Indian farmers with AI-driven crop insights, disease
                     detection, and direct marketplace access.</p>
             </div>
 
             <div class="footer-col">
-                <h3>Platform</h3>
+                <h3 data-i18n="footer_platform">Platform</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="#dashboard" onclick="showSection('dashboard'); return false;">Dashboard</a></li>
-                    <li><a href="#" onclick="openSubscription(); return false;">Pricing Plans</a></li>
+                    <li><a href="index.html" data-i18n="footer_home">Home</a></li>
+                    <li><a href="#dashboard" onclick="showSection('dashboard'); return false;" data-i18n="nav_home">Dashboard</a></li>
+                    <li><a href="#" onclick="openSubscription(); return false;" data-i18n="footer_pricing">Pricing Plans</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
-                <h3>Other Links</h3>
+                <h3 data-i18n="footer_links">Other Links</h3>
                 <ul>
-                    <li><a href="info.html?page=disclaimer">Disclaimer</a></li>
-                    <li><a href="info.html?page=faq">FAQs</a></li>
-                    <li><a href="info.html?page=methodology">AI Methodology</a></li>
+                    <li><a href="info.html?page=disclaimer" data-i18n="footer_disclaimer">Disclaimer</a></li>
+                    <li><a href="info.html?page=faq" data-i18n="footer_faq">FAQs</a></li>
+                    <li><a href="info.html?page=methodology" data-i18n="footer_ai_method">AI Methodology</a></li>
 
                 </ul>
             </div>
 
             <div class="footer-col">
-                <h3>Legal</h3>
+                <h3 data-i18n="footer_legal">Legal</h3>
                 <ul>
-                    <li><a href="info.html?page=terms">Terms & Conditions</a></li>
-                    <li><a href="info.html?page=privacy">Privacy Policy</a></li>
-                    <li><a href="info.html?page=dataprotection">Data Protection</a></li>
-                    <li><a href="info.html?page=accessibility">Accessibility</a></li>
+                    <li><a href="info.html?page=terms" data-i18n="footer_terms">Terms & Conditions</a></li>
+                    <li><a href="info.html?page=privacy" data-i18n="footer_privacy">Privacy Policy</a></li>
+                    <li><a href="info.html?page=dataprotection" data-i18n="footer_data_protection">Data Protection</a></li>
+                    <li><a href="info.html?page=accessibility" data-i18n="footer_accessibility">Accessibility</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
-                <h3>About</h3>
+                <h3 data-i18n="footer_about">About</h3>
                 <ul>
-                    <li><a href="#" onclick="showAboutPage(); return false;">About Section</a></li>
+                    <li><a href="#" onclick="showAboutPage(); return false;" data-i18n="footer_about_section">About Section</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <div class="last-updated">Last updated: 16-03-2026</div>
-            <p>&copy; 2026 Bharat Farm. Empowering Indian Agriculture.</p>
+            <div class="last-updated" data-i18n="footer_last_updated">Last updated: 16-03-2026</div>
+            <p data-i18n="footer_copyright">&copy; 2026 Bharat Farm. Empowering Indian Agriculture.</p>
         </div>
     </footer>
     </div>
@@ -1960,83 +1959,83 @@
                     <i class="fas fa-seedling"></i>
                 </div>
                 <h1>Bharat Farm</h1>
-                <p class="tagline">Smart Agriculture Platform</p>
+                <p class="tagline" data-i18n="about_tagline">Smart Agriculture Platform</p>
             </div>
 
             <div class="about-section">
-                <h2><i class="fas fa-info-circle"></i> About BharatFarm</h2>
-                <p>BharatFarm is a comprehensive web application designed to empower Indian farmers with modern
+                <h2><i class="fas fa-info-circle"></i> <span data-i18n="about_heading">About BharatFarm</span></h2>
+                <p data-i18n="about_desc">BharatFarm is a comprehensive web application designed to empower Indian farmers with modern
                     technology and data-driven insights. Our platform provides intelligent tools for crop planning,
                     disease detection, weather monitoring, and financial planning to help farmers make smarter decisions
                     and increase productivity.</p>
             </div>
 
             <div class="about-section">
-                <h2><i class="fas fa-star"></i> Key Features</h2>
+                <h2><i class="fas fa-star"></i> <span data-i18n="key_features_title">Key Features</span></h2>
                 <div class="features-grid">
                     <div class="feature-item">
                         <i class="fas fa-robot"></i>
-                        <h3>AI Farming Assistant</h3>
+                        <h3 data-i18n="feat_ai_assistant">AI Farming Assistant</h3>
                         <p>24/7 smart chatbot for personalized agricultural expert advice</p>
                     </div>
                     <div class="feature-item">
                         <i class="fas fa-store"></i>
-                        <h3>Smart Marketplace</h3>
-                        <p>Integrated e-commerce portal for seeds, tools, and fertilizers</p>
+                        <h3 data-i18n="feat_smart_market">Smart Marketplace</h3>
+                        <p data-i18n="smart_market_about_desc">Integrated e-commerce portal for seeds, tools, and fertilizers</p>
                     </div>
                     <div class="feature-item">
                         <i class="fas fa-camera"></i>
-                        <h3>AI Disease Scanner</h3>
-                        <p>Advanced Gemini-powered diagnosis for crop health and diseases</p>
+                        <h3 data-i18n="feat_disease_scanner">AI Disease Scanner</h3>
+                        <p data-i18n="ai_scanner_about_desc">Advanced Gemini-powered diagnosis for crop health and diseases</p>
                     </div>
                     <div class="feature-item">
                         <i class="fas fa-cloud-sun"></i>
-                        <h3>Weather Monitoring</h3>
-                        <p>Real-time localized weather data with smart safety alerts</p>
+                        <h3 data-i18n="feat_weather">Weather Monitoring</h3>
+                        <p data-i18n="weather_monitor_about_desc">Real-time localized weather data with smart safety alerts</p>
                     </div>
                     <div class="feature-item">
                         <i class="fas fa-calculator"></i>
-                        <h3>Cost Calculator</h3>
+                        <h3 data-i18n="feat_cost_calc">Cost Calculator</h3>
                         <p>AI-augmented financial planning for crop investment and profit</p>
                     </div>
                     <div class="feature-item">
                         <i class="fas fa-road"></i>
-                        <h3>Activity Roadmap</h3>
-                        <p>Intelligent day-by-day scheduling for optimized cultivation</p>
+                        <h3 data-i18n="feat_activity_roadmap">Activity Roadmap</h3>
+                        <p data-i18n="activity_roadmap_about_desc">Intelligent day-by-day scheduling for optimized cultivation</p>
                     </div>
                 </div>
             </div>
 
             <div class="about-section">
-                <h2><i class="fas fa-users"></i> Development Team</h2>
-                <p class="team-intro">BharatFarm was developed by a dedicated team of students passionate about
+                <h2><i class="fas fa-users"></i> <span data-i18n="dev_team">Development Team</span></h2>
+                <p class="team-intro" data-i18n="team_intro_text">BharatFarm was developed by a dedicated team of students passionate about
                     leveraging technology to support Indian agriculture:</p>
                 <div class="developers-grid">
                     <div class="developer-card">
                         <img src="assets/Souvik.jpeg" alt="Souvik Dey" class="developer-photo">
                         <h3>Souvik Dey</h3>
-                        <p>Lead Developer</p>
+                        <p data-i18n="lead_dev">Lead Developer</p>
                         <a href="https://www.linkedin.com/in/souvik-dey-400497366/?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                             class="connect-btn" target="_blank"><i class="fab fa-linkedin"></i> Connect</a>
                     </div>
                     <div class="developer-card">
                         <img src="assets/Partha.jpeg" alt="Partha Sarathi Sarkar" class="developer-photo">
                         <h3>Partha Sarathi Sarkar</h3>
-                        <p>Full Stack Developer</p>
+                        <p data-i18n="full_stack_dev">Full Stack Developer</p>
                         <a href="https://www.linkedin.com/in/partha-sarathi-sarkar-7385a8367/?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                             class="connect-btn" target="_blank"><i class="fab fa-linkedin"></i> Connect</a>
                     </div>
                     <div class="developer-card">
                         <img src="assets/Samrat.jpeg" alt="Samrat Chatterjee" class="developer-photo">
                         <h3>Samrat Chatterjee</h3>
-                        <p>Backend Developer</p>
+                        <p data-i18n="backend_dev">Backend Developer</p>
                         <a href="https://www.linkedin.com/in/samrat-chatterjee-2aa543368/?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                             class="connect-btn" target="_blank"><i class="fab fa-linkedin"></i> Connect</a>
                     </div>
                     <div class="developer-card">
                         <img src="assets/Snehasis.jpeg" alt="Snehasis Chakroborty" class="developer-photo">
                         <h3>Snehasis Chakroborty</h3>
-                        <p>Frontend Developer</p>
+                        <p data-i18n="frontend_dev">Frontend Developer</p>
                         <a href="https://www.linkedin.com/in/snehasis-chakraborty-2b68823a6/?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                             class="connect-btn" target="_blank"><i class="fab fa-linkedin"></i> Connect</a>
                     </div>
@@ -2044,7 +2043,7 @@
             </div>
 
             <div class="about-section">
-                <h2><i class="fas fa-heart"></i> Our Mission</h2>
+                <h2><i class="fas fa-heart"></i> <span data-i18n="our_mission">Our Mission</span></h2>
                 <p>To bridge the gap between traditional farming practices and modern technology, making advanced
                     agricultural tools accessible to every farmer in India. We believe that with the right information
                     and tools, farmers can significantly improve their yields, reduce costs, and make more informed
@@ -2052,8 +2051,8 @@
             </div>
 
             <div class="about-footer">
-                <p>&copy; 2026 BharatFarm - All Rights Reserved</p>
-                <p>Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> for Indian Farmers</p>
+                <p data-i18n="all_rights">&copy; 2026 BharatFarm - All Rights Reserved</p>
+                <p data-i18n="made_with_love">Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> for Indian Farmers</p>
             </div>
         </div>
     </div> <!-- Close About container if any? Actually just appending -->
