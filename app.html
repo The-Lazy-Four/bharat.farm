@@ -81,31 +81,31 @@
             </div>
 
             <h1 class="loading-title">Bharat Farm</h1>
-            <p class="loading-subtitle">Preparing your smart farming dashboard...</p>
+            <p class="loading-subtitle" data-i18n="loading_subtitle">Preparing your smart farming dashboard...</p>
 
             <div class="loading-progress-container">
                 <div class="loading-progress-bar">
                     <div class="loading-progress-fill" id="loadingProgressFill"></div>
                 </div>
-                <p class="loading-status"><span id="loadingStatus">Initializing...</span></p>
+                <p class="loading-status"><span id="loadingStatus" data-i18n="loading_status_init">Initializing...</span></p>
             </div>
 
             <div class="loading-features">
                 <div class="loading-feature">
                     <div class="loading-feature-icon"><i class="fas fa-cloud-sun"></i></div>
-                    <span>Weather</span>
+                    <span data-i18n="loading_feature_weather">Weather</span>
                 </div>
                 <div class="loading-feature">
                     <div class="loading-feature-icon"><i class="fas fa-camera"></i></div>
-                    <span>Leaf Scanner</span>
+                    <span data-i18n="loading_feature_scanner">Leaf Scanner</span>
                 </div>
                 <div class="loading-feature">
                     <div class="loading-feature-icon"><i class="fas fa-calculator"></i></div>
-                    <span>Calculator</span>
+                    <span data-i18n="loading_feature_calculator">Calculator</span>
                 </div>
                 <div class="loading-feature">
                     <div class="loading-feature-icon"><i class="fas fa-road"></i></div>
-                    <span>Roadmap</span>
+                    <span data-i18n="loading_feature_roadmap">Roadmap</span>
                 </div>
             </div>
         </div>
@@ -119,44 +119,44 @@
             </button>
             <div class="logo"><i class="fas fa-seedling"></i></div>
             <h1>Bharat Farm</h1>
-            <p>Your smart farming companion for better crop planning and higher productivity</p>
+            <p data-i18n="login_tagline">Your smart farming companion for better crop planning and higher productivity</p>
         </div>
         <div class="login-right">
             <div class="login-box">
-                <h2 id="authTitle">Welcome Back</h2>
-                <p class="subtitle" id="authSubtitle">Login to access your farming dashboard</p>
+                <h2 id="authTitle" data-i18n="welcome_back">Welcome Back</h2>
+                <p class="subtitle" id="authSubtitle" data-i18n="login_subtitle">Login to access your farming dashboard</p>
 
                 <div class="auth-tabs">
-                    <button class="active" onclick="switchAuthTab('login')">Login</button>
-                    <button onclick="switchAuthTab('register')">Register</button>
-                    <button onclick="switchAuthTab('forgot')" style="display: none;" id="forgotPasswordTab">Forgot
+                    <button class="active" onclick="switchAuthTab('login')" data-i18n="login">Login</button>
+                    <button onclick="switchAuthTab('register')" data-i18n="register">Register</button>
+                    <button onclick="switchAuthTab('forgot')" style="display: none;" id="forgotPasswordTab" data-i18n="forgot_password">Forgot
                         Password</button>
                 </div>
 
                 <!-- LOGIN FORM -->
                 <form id="loginForm" onsubmit="handleLogin(event)">
                     <div class="form-group">
-                        <label>Phone Number</label>
+                        <label data-i18n="phone_number">Phone Number</label>
                         <div class="input-icon">
                             <i class="fas fa-phone"></i>
-                            <input type="tel" id="loginPhone" placeholder="Enter phone number" required
+                            <input type="tel" id="loginPhone" placeholder="Enter phone number" data-i18n="enter_phone_placeholder" required
                                 pattern="[0-9]{10}" maxlength="10">
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Password</label>
+                        <label data-i18n="password">Password</label>
                         <div class="input-icon">
                             <i class="fas fa-lock"></i>
-                            <input type="password" id="loginPassword" placeholder="Enter password" required
+                            <input type="password" id="loginPassword" placeholder="Enter password" data-i18n="enter_password_placeholder" required
                                 minlength="6">
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-lg btn-block">
+                    <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="login">
                         <i class="fas fa-sign-in-alt"></i> Login
                     </button>
                     <div style="text-align: center; margin-top: var(--spacing-md);">
                         <a href="#" onclick="switchAuthTab('forgot'); return false;"
-                            style="color: var(--primary); text-decoration: none; font-size: 0.9rem;">
+                            style="color: var(--primary); text-decoration: none; font-size: 0.9rem;" data-i18n="forgot_password_link">
                             <i class="fas fa-key"></i> Forgot Password?
                         </a>
                     </div>
@@ -165,34 +165,34 @@
                 <!-- FORGOT PASSWORD FORM -->
                 <form id="forgotPasswordForm" style="display: none;" onsubmit="handleForgotPassword(event)">
                     <div class="form-group">
-                        <label>Phone Number</label>
+                        <label data-i18n="phone_number">Phone Number</label>
                         <div class="input-icon">
                             <i class="fas fa-phone"></i>
-                            <input type="tel" id="forgotPhone" placeholder="Enter registered phone number" required
+                            <input type="tel" id="forgotPhone" placeholder="Enter registered phone number" data-i18n="enter_registered_phone" required
                                 pattern="[0-9]{10}" maxlength="10">
                         </div>
                     </div>
                     <div class="form-group" id="newPasswordGroup" style="display: none;">
-                        <label>New Password</label>
+                        <label data-i18n="new_password_label">New Password</label>
                         <div class="input-icon">
                             <i class="fas fa-lock"></i>
-                            <input type="password" id="newPassword" placeholder="Enter new password" minlength="6">
+                            <input type="password" id="newPassword" placeholder="Enter new password" data-i18n="enter_new_password_placeholder" minlength="6">
                         </div>
                     </div>
                     <div class="form-group" id="confirmNewPasswordGroup" style="display: none;">
-                        <label>Confirm New Password</label>
+                        <label data-i18n="confirm_new_password_label">Confirm New Password</label>
                         <div class="input-icon">
                             <i class="fas fa-lock"></i>
-                            <input type="password" id="confirmNewPassword" placeholder="Confirm new password"
+                            <input type="password" id="confirmNewPassword" placeholder="Confirm new password" data-i18n="confirm_new_password_placeholder"
                                 minlength="6">
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-lg btn-block" id="forgotPasswordBtn">
+                    <button type="submit" class="btn btn-primary btn-lg btn-block" id="forgotPasswordBtn" data-i18n="verify_phone">
                         <i class="fas fa-search"></i> Verify Phone Number
                     </button>
                     <div style="text-align: center; margin-top: var(--spacing-md);">
                         <a href="#" onclick="switchAuthTab('login'); return false;"
-                            style="color: var(--primary); text-decoration: none; font-size: 0.9rem;">
+                            style="color: var(--primary); text-decoration: none; font-size: 0.9rem;" data-i18n="back_to_login">
                             <i class="fas fa-arrow-left"></i> Back to Login
                         </a>
                     </div>
@@ -201,43 +201,43 @@
                 <!-- REGISTER FORM -->
                 <form id="registerForm" style="display: none;" onsubmit="handleRegister(event)">
                     <div class="form-group">
-                        <label>Full Name</label>
+                        <label data-i18n="full_name">Full Name</label>
                         <div class="input-icon">
                             <i class="fas fa-user"></i>
-                            <input type="text" id="regName" placeholder="Enter your name" required minlength="3">
+                            <input type="text" id="regName" placeholder="Enter your name" data-i18n="enter_name_placeholder" required minlength="3">
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Phone Number</label>
+                        <label data-i18n="phone_number">Phone Number</label>
                         <div class="input-icon">
                             <i class="fas fa-phone"></i>
-                            <input type="tel" id="regPhone" placeholder="Enter phone number" required
+                            <input type="tel" id="regPhone" placeholder="Enter phone number" data-i18n="enter_phone_placeholder" required
                                 pattern="[0-9]{10}" maxlength="10">
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Password</label>
+                        <label data-i18n="password">Password</label>
                         <div class="input-icon">
                             <i class="fas fa-lock"></i>
-                            <input type="password" id="regPassword" placeholder="Create password" required
+                            <input type="password" id="regPassword" placeholder="Create password" data-i18n="create_password_placeholder" required
                                 minlength="6">
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Confirm Password</label>
+                        <label data-i18n="confirm_password">Confirm Password</label>
                         <div class="input-icon">
                             <i class="fas fa-lock"></i>
-                            <input type="password" id="regConfirmPassword" placeholder="Confirm password" required
+                            <input type="password" id="regConfirmPassword" placeholder="Confirm password" data-i18n="confirm_password_placeholder" required
                                 minlength="6">
                         </div>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-lg btn-block">
+                    <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="register">
                         <i class="fas fa-user-plus"></i> Register
                     </button>
                 </form>
 
                 <div class="login-footer">
-                    <p>By continuing, you agree to our Terms of Service</p>
+                    <p data-i18n="terms_footer">By continuing, you agree to our Terms of Service</p>
                 </div>
             </div>
         </div>
@@ -280,54 +280,54 @@
         <div class="modal-content subscription-modal">
             <button class="close-modal-btn" onclick="closeSubscription()"><i class="fas fa-times"></i></button>
             <div class="subscription-header">
-                <h2>Choose Your Farming Plan</h2>
-                <p>Unlock advanced tools to maximize your yield</p>
-                <div class="highlight-note"><i class="fas fa-gift"></i> 1st month is FREE for all new users!</div>
+                <h2 data-i18n="premium_plan_title">Choose Your Farming Plan</h2>
+                <p data-i18n="premium_plan_subtitle">Unlock advanced tools to maximize your yield</p>
+                <div class="highlight-note" data-i18n="premium_free_month"><i class="fas fa-gift"></i> 1st month is FREE for all new users!</div>
             </div>
 
             <div class="pricing-container">
                 <!-- FREE PLAN -->
                 <div class="pricing-card free">
                     <div class="plan-header">
-                        <h3>Free Version</h3>
-                        <div class="price">₹0<span>/month</span></div>
+                        <h3 data-i18n="free_version">Free Version</h3>
+                        <div class="price">₹0<span data-i18n="per_month">/month</span></div>
                     </div>
                     <ul class="features-list">
-                        <li id="freeDashboard"><i class="fas fa-check"></i> Basic Dashboard</li>
-                        <li id="freeWeather"><i class="fas fa-check"></i> Weather Updates</li>
-                        <li id="freeCalculator"><i class="fas fa-check"></i> Cost Calculator</li>
-                        <li id="freeMarketplace"><i class="fas fa-check"></i> Browse Marketplace</li>
-                        <li id="lockedLeafScanner" class="disabled"><i class="fas fa-times"></i> Leaf Disease Scanner
+                        <li id="freeDashboard" data-i18n="free_dashboard"><i class="fas fa-check"></i> Basic Dashboard</li>
+                        <li id="freeWeather" data-i18n="free_weather"><i class="fas fa-check"></i> Weather Updates</li>
+                        <li id="freeCalculator" data-i18n="free_calculator"><i class="fas fa-check"></i> Cost Calculator</li>
+                        <li id="freeMarketplace" data-i18n="free_marketplace"><i class="fas fa-check"></i> Browse Marketplace</li>
+                        <li id="lockedLeafScanner" class="disabled" data-i18n="premium_leaf_scanner"><i class="fas fa-times"></i> Leaf Disease Scanner
                         </li>
-                        <li id="lockedRoadmap" class="disabled"><i class="fas fa-times"></i> Detailed Activity Roadmap
+                        <li id="lockedRoadmap" class="disabled" data-i18n="free_roadmap"><i class="fas fa-times"></i> Detailed Activity Roadmap
                         </li>
-                        <li id="lockedSupport" class="disabled"><i class="fas fa-times"></i> Expert Support</li>
+                        <li id="lockedSupport" class="disabled" data-i18n="free_support"><i class="fas fa-times"></i> Expert Support</li>
                     </ul>
-                    <button class="btn btn-outline btn-block disabled-btn">Current Plan</button>
+                    <button class="btn btn-outline btn-block disabled-btn" data-i18n="current_plan">Current Plan</button>
                 </div>
 
                 <!-- PREMIUM PLAN -->
                 <div class="pricing-card premium" id="premiumCard">
-                    <div class="popular-tag">RECOMMENDED</div>
+                    <div class="popular-tag" data-i18n="recommended_tag">RECOMMENDED</div>
                     <div class="plan-header">
-                        <h3>Premium Version</h3>
-                        <div class="price">₹49<span>/month</span></div>
+                        <h3 data-i18n="premium_version">Premium Version</h3>
+                        <div class="price">₹49<span data-i18n="per_month">/month</span></div>
                     </div>
                     <ul class="features-list">
-                        <li id="premiumLeafScanner"><i class="fas fa-check-circle"></i> <strong>Leaf Disease
+                        <li id="premiumLeafScanner" data-i18n="premium_leaf_scanner"><i class="fas fa-check-circle"></i> <strong>Leaf Disease
                                 Scanner</strong></li>
-                        <li id="premiumRoadmap"><i class="fas fa-check-circle"></i> <strong>Farming Activity
+                        <li id="premiumRoadmap" data-i18n="premium_roadmap"><i class="fas fa-check-circle"></i> <strong>Farming Activity
                                 Roadmap</strong></li>
-                        <li id="premiumMarketplace"><i class="fas fa-check-circle"></i> <strong>AI-Driven
+                        <li id="premiumMarketplace" data-i18n="premium_marketplace"><i class="fas fa-check-circle"></i> <strong>AI-Driven
                                 Marketplace</strong></li>
-                        <li id="premiumTrade"><i class="fas fa-check"></i> Direct-to-Buyer Trade</li>
-                        <li id="premiumCommission"><i class="fas fa-check"></i> Zero Commission Sales</li>
-                        <li id="premiumWeather"><i class="fas fa-check"></i> Advanced Weather Alerts</li>
-                        <li id="premiumRevenue"><i class="fas fa-check"></i> Revenue Predictions</li>
-                        <li id="premiumSupport"><i class="fas fa-check"></i> Priority Support</li>
-                        <li id="premiumAdFree"><i class="fas fa-check"></i> Ad-free Experience</li>
+                        <li id="premiumTrade" data-i18n="premium_trade"><i class="fas fa-check"></i> Direct-to-Buyer Trade</li>
+                        <li id="premiumCommission" data-i18n="premium_commission"><i class="fas fa-check"></i> Zero Commission Sales</li>
+                        <li id="premiumWeather" data-i18n="premium_weather"><i class="fas fa-check"></i> Advanced Weather Alerts</li>
+                        <li id="premiumRevenue" data-i18n="premium_revenue"><i class="fas fa-check"></i> Revenue Predictions</li>
+                        <li id="premiumSupport" data-i18n="premium_support"><i class="fas fa-check"></i> Priority Support</li>
+                        <li id="premiumAdFree" data-i18n="premium_ad_free"><i class="fas fa-check"></i> Ad-free Experience</li>
                     </ul>
-                    <button class="btn btn-primary btn-block glow-effect" onclick="showPaymentModal()">Subscribe
+                    <button class="btn btn-primary btn-block glow-effect" onclick="showPaymentModal()" data-i18n="subscribe_now">Subscribe
                         Now!</button>
                 </div>
 
@@ -338,11 +338,11 @@
                     <!-- STATE 1: SELECTION -->
                     <div id="paymentSelectionState">
                         <button class="btn btn-outline" onclick="hidePaymentModal()"
-                            style="padding: 5px 10px; margin-bottom: 15px; align-self: flex-start; border: none; background: transparent;"><i
+                            style="padding: 5px 10px; margin-bottom: 15px; align-self: flex-start; border: none; background: transparent;" data-i18n="back_btn"><i
                                 class="fas fa-arrow-left"></i> Back</button>
                         <div class="plan-header" style="margin-bottom: 20px;">
-                            <h3>Select Payment Method</h3>
-                            <p style="color: var(--text-muted); font-size: 0.9rem;">Amount to pay: ₹49</p>
+                            <h3 data-i18n="select_payment">Select Payment Method</h3>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="amount_to_pay">Amount to pay: ₹49</p>
                         </div>
 
                         <div style="display: flex; flex-direction: column; gap: 12px; text-align: left;">
@@ -355,8 +355,8 @@
                                         <i class="fas fa-mobile-alt"></i>
                                     </div>
                                     <div style="display: flex; flex-direction: column;">
-                                        <span style="font-weight: 600; font-size: 1rem; color: #333;">Pay via UPI</span>
-                                        <span style="font-size: 0.8rem; color: #666;">GPay, PhonePe, Paytm, etc.</span>
+                                        <span style="font-weight: 600; font-size: 1rem; color: #333;" data-i18n="pay_via_upi">Pay via UPI</span>
+                                        <span style="font-size: 0.8rem; color: #666;" data-i18n="upi_options">GPay, PhonePe, Paytm, etc.</span>
                                     </div>
                                 </div>
                                 <i class="fas fa-chevron-right" style="color: #ccc;"></i>
@@ -371,9 +371,9 @@
                                         <i class="fas fa-credit-card"></i>
                                     </div>
                                     <div style="display: flex; flex-direction: column;">
-                                        <span style="font-weight: 600; font-size: 1rem; color: #333;">Credit / Debit
+                                        <span style="font-weight: 600; font-size: 1rem; color: #333;" data-i18n="credit_debit_card">Credit / Debit
                                             Card</span>
-                                        <span style="font-size: 0.8rem; color: #666;">Visa, Mastercard, RuPay</span>
+                                        <span style="font-size: 0.8rem; color: #666;" data-i18n="card_options">Visa, Mastercard, RuPay</span>
                                     </div>
                                 </div>
                                 <i class="fas fa-chevron-right" style="color: #ccc;"></i>
@@ -388,8 +388,8 @@
                                         <i class="fas fa-university"></i>
                                     </div>
                                     <div style="display: flex; flex-direction: column;">
-                                        <span style="font-weight: 600; font-size: 1rem; color: #333;">Netbanking</span>
-                                        <span style="font-size: 0.8rem; color: #666;">All major Indian banks</span>
+                                        <span style="font-weight: 600; font-size: 1rem; color: #333;" data-i18n="netbanking">Netbanking</span>
+                                        <span style="font-size: 0.8rem; color: #666;" data-i18n="netbanking_options">All major Indian banks</span>
                                     </div>
                                 </div>
                                 <i class="fas fa-chevron-right" style="color: #ccc;"></i>
@@ -404,11 +404,11 @@
                         <div class="spinner"
                             style="margin: 0 auto 20px auto; width: 50px; height: 50px; border-radius: 50%; border: 4px solid rgba(76, 175, 80, 0.2); border-top-color: var(--primary); animation: spin 1s infinite linear;">
                         </div>
-                        <h3 style="margin-bottom: 10px;">Waiting for UPI App...</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Please check your phone and
+                        <h3 style="margin-bottom: 10px;" data-i18n="waiting_upi">Waiting for UPI App...</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="complete_payment_msg">Please check your phone and
                             complete the payment of ₹49.</p>
                         <button class="btn btn-outline" onclick="hidePaymentModal()"
-                            style="margin-top: 30px; font-size: 0.9rem;">Cancel Request</button>
+                            style="margin-top: 30px; font-size: 0.9rem;" data-i18n="cancel_request">Cancel Request</button>
                     </div>
 
                     <!-- STATE 3: SUCCESS -->
@@ -417,10 +417,10 @@
                             style="width: 80px; height: 80px; background: rgba(76, 175, 80, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto;">
                             <i class="fas fa-check" style="font-size: 40px; color: var(--success);"></i>
                         </div>
-                        <h2 style="color: var(--success); margin-bottom: 10px;">Payment Successful!</h2>
-                        <p style="color: var(--text-secondary); margin-bottom: 30px;">Your Premium subscription is now
+                        <h2 style="color: var(--success); margin-bottom: 10px;" data-i18n="payment_successful">Payment Successful!</h2>
+                        <p style="color: var(--text-secondary); margin-bottom: 30px;" data-i18n="premium_activated">Your Premium subscription is now
                             active. All features have been unlocked.</p>
-                        <button class="btn btn-primary btn-block glow-effect" onclick="closeSubscription()">Continue to
+                        <button class="btn btn-primary btn-block glow-effect" onclick="closeSubscription()" data-i18n="continue_dashboard">Continue to
                             Dashboard</button>
                     </div>
                 </div>
@@ -455,11 +455,11 @@
                         <i id="headerProfileIcon" class="fas fa-user" style="font-size: 1.2rem;"></i>
                     </button>
                     <button class="subscription-btn" onclick="openSubscription()" id="headerPremiumBtn">
-                        <i class="fas fa-crown"></i> <span id="headerPremiumLabel">Premium</span>
+                        <i class="fas fa-crown"></i> <span id="headerPremiumLabel" data-i18n="header_premium">Premium</span>
                     </button>
 
                     <button class="logout-btn" onclick="handleLogout()" id="headerLogoutBtn">
-                        <i class="fas fa-sign-out-alt"></i> <span id="headerLogoutLabel">Logout</span>
+                        <i class="fas fa-sign-out-alt"></i> <span id="headerLogoutLabel" data-i18n="header_logout">Logout</span>
                     </button>
                 </div>
             </div>
@@ -479,20 +479,20 @@
 
                     <div class="dash-hero-content">
                         <h2 class="dash-hero-title">
-                            <span id="dashHeroTitle">Your AI Companion for</span><br>
-                            <span class="dash-hero-accent" id="dashHeroAccent">Smarter Farming</span>
+                            <span id="dashHeroTitle" data-i18n="hero_title">Your AI Companion for</span><br>
+                            <span class="dash-hero-accent" id="dashHeroAccent" data-i18n="hero_accent">Smarter Farming</span>
                         </h2>
-                        <p class="dash-hero-sub" id="dashHeroSub">Welcome, <strong><span
+                        <p class="dash-hero-sub" id="dashHeroSub" data-i18n="hero_sub">Welcome, <strong><span
                                     id="welcomeName">Farmer</span></strong>! Empowering Indian agriculture with
                             real-time intelligence, voice-first
                             assistance, and direct market access.</p>
                         <div class="dash-hero-cta">
                             <button class="dash-btn dash-btn-primary" onclick="showSection('crops')"
-                                id="dashHeroBtnStart">
+                                id="dashHeroBtnStart" data-i18n="hero_get_started">
                                 <i class="fas fa-seedling"></i> Get Started
                             </button>
                             <button class="dash-btn dash-btn-outline" onclick="showSection('scanner')"
-                                id="dashHeroBtnExplore">
+                                id="dashHeroBtnExplore" data-i18n="hero_explore">
                                 <i class="fas fa-leaf"></i> Explore Ecosystem
                             </button>
                         </div>
@@ -502,8 +502,8 @@
 
                 <!-- ── FEATURE GRID ──────────────────────────── -->
                 <div class="dash-section-header">
-                    <span class="dash-section-tag" id="dashEcosystemTag">THE ECOSYSTEM</span>
-                    <h2 class="dash-section-title" id="dashEcosystemTitle">Cultivating the Future</h2>
+                    <span class="dash-section-tag" id="dashEcosystemTag" data-i18n="ecosystem_tag">THE ECOSYSTEM</span>
+                    <h2 class="dash-section-title" id="dashEcosystemTitle" data-i18n="ecosystem_title">Cultivating the Future</h2>
                 </div>
 
                 <div class="dash-feature-grid">
@@ -511,14 +511,14 @@
                     <!-- Gamification Card -->
                     <div class="dash-feature-card gamification-card" onclick="openDailyQuiz()">
                         <div class="g-card-header">
-                            <div class="level-badge" id="gami-level"><i class="fas fa-medal"></i> Lvl 1</div>
+                            <div class="level-badge" id="gami-level"><i class="fas fa-medal"></i> <span data-i18n="gami_lvl">Lvl</span> 1</div>
                             <div class="xp-total-badge"><i class="fas fa-star xp-icon"></i> <span
                                     id="gami-total-xp">0</span> XP</div>
                             <div class="rank-badge"><i class="fas fa-trophy"></i> <span id="gami-rank">#--</span></div>
                         </div>
                         <div class="xp-container">
                             <div class="xp-label">
-                                <span id="gami-xp-label">Experience</span>
+                                <span id="gami-xp-label" data-i18n="gami_xp">Experience</span>
                                 <span id="gami-xp-text">0 / 100 XP</span>
                             </div>
                             <div class="xp-bar-bg">
@@ -527,7 +527,7 @@
                         </div>
                         <button class="btn-gami btn-daily" id="gami-daily-btn-wrapper"
                             onclick="event.stopPropagation(); openDailyQuiz()">
-                            <i class="fas fa-brain"></i> <span id="gami-daily-btn">Take Daily Quiz</span>
+                            <i class="fas fa-brain"></i> <span id="gami-daily-btn" data-i18n="gami_take_quiz">Take Daily Quiz</span>
                         </button>
                         <div id="quiz-countdown"
                             style="display:none; text-align:center; font-size:0.75rem; color:var(--text-muted); margin-top:4px;">
@@ -538,16 +538,16 @@
                     <!-- Next Activity Card -->
                     <div class="dash-feature-card dash-card-activity" onclick="showSection('crops')">
                         <div class="dash-feature-text">
-                            <h3 id="dashFloatActivityLabel">Next Activity</h3>
+                            <h3 id="dashFloatActivityLabel" data-i18n="float_activity_label">Next Activity</h3>
                             <div style="margin-bottom: 12px;">
                                 <strong
                                     style="font-size: 1.4rem; color: var(--text-primary); display: block; margin-bottom: 4px;"
-                                    id="dashNextActivity">Select crop</strong>
-                                <span class="dash-float-status safe" id="dashNextActivityStatus">View Roadmap</span>
+                                    id="dashNextActivity" data-i18n="float_activity_value">Select crop</strong>
+                                <span class="dash-float-status safe" id="dashNextActivityStatus" data-i18n="float_roadmap_status">View Roadmap</span>
                             </div>
                             <p>Smart task scheduling based on precise crop lifecycles and hyper-local data.</p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('crops')">
-                                <i class="fas fa-tasks"></i> <span>Open Roadmap</span>
+                                <i class="fas fa-tasks"></i> <span data-i18n="float_roadmap_status">Open Roadmap</span>
                             </button>
                         </div>
                         <div class="dash-feature-visual dash-visual-activity">
@@ -559,16 +559,16 @@
                     <!-- Weather Card -->
                     <div class="dash-feature-card dash-card-weather" onclick="showSection('weather')">
                         <div class="dash-feature-text">
-                            <h3 id="dashFloatWeatherLabel">Weather Alert</h3>
+                            <h3 id="dashFloatWeatherLabel" data-i18n="float_weather_label">Weather Alert</h3>
                             <div style="display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px;">
                                 <span
                                     style="font-size: 2.2rem; font-weight: 900; color: var(--text-primary); line-height: 1;"
                                     id="dashWeatherStatus">32°C</span>
-                                <span class="dash-float-status" id="dashWeatherSafety">SAFE</span>
+                                <span class="dash-float-status" id="dashWeatherSafety" data-i18n="safe_farming">SAFE</span>
                             </div>
                             <p>Real-time hyper-local weather tracking to protect your yield.</p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('weather')">
-                                <i class="fas fa-cloud-sun-rain"></i> <span>View Forecast</span>
+                                <i class="fas fa-cloud-sun-rain"></i> <span data-i18n="get_weather">View Forecast</span>
                             </button>
                         </div>
                         <div class="dash-feature-visual dash-visual-weather">
@@ -580,8 +580,8 @@
                     <!-- KrishiBot -->
                     <div class="dash-feature-card dash-card-krishibot" onclick="showSection('dashboard')">
                         <div class="dash-feature-text">
-                            <h3 id="dashKbTitle">KrishiBot: Voice First AI</h3>
-                            <p id="dashKbDesc">Talk to your farm. Get advice in your local dialect on irrigation, pest
+                            <h3 id="dashKbTitle" data-i18n="kb_title">KrishiBot: Voice First AI</h3>
+                            <p id="dashKbDesc" data-i18n="kb_desc">Talk to your farm. Get advice in your local dialect on irrigation, pest
                                 control, and market trends.</p>
                             <div class="dash-waveform">
                                 <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -589,7 +589,7 @@
                             <button class="dash-feature-cta"
                                 onclick="event.stopPropagation(); if(typeof openVoiceOverlay!=='undefined') openVoiceOverlay()"
                                 id="dashKbBtn">
-                                <i class="fas fa-microphone"></i><span class="cta-label" id="dashKbCtaLabel"> Talk
+                                <i class="fas fa-microphone"></i><span class="cta-label" id="dashKbCtaLabel" data-i18n="kb_cta"> Talk
                                     Now</span>
                             </button>
                         </div>
@@ -606,12 +606,12 @@
                                 alt="Leaf disease scanning" loading="lazy">
                         </div>
                         <div class="dash-feature-text">
-                            <h3 id="dashLsTitle">Leaf Scanner</h3>
-                            <p id="dashLsDesc">Instant Gemini-powered crop disease diagnosis from a single photograph.
+                            <h3 id="dashLsTitle" data-i18n="ls_title">Leaf Scanner</h3>
+                            <p id="dashLsDesc" data-i18n="ls_desc">Instant Gemini-powered crop disease diagnosis from a single photograph.
                             </p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('scanner')"
                                 id="dashLsBtn">
-                                <i class="fas fa-camera"></i> <span id="dashLsCtaLabel">Launch Scan</span>
+                                <i class="fas fa-camera"></i> <span id="dashLsCtaLabel" data-i18n="ls_cta">Launch Scan</span>
                             </button>
                         </div>
                     </div>
@@ -619,8 +619,8 @@
                     <!-- Smart Market -->
                     <div class="dash-feature-card dash-card-market" onclick="showSection('marketplace')">
                         <div class="dash-feature-text">
-                            <h3 id="dashSmTitle">Smart Market</h3>
-                            <p id="dashSmDesc">Sell direct to urban clusters. Cut the middleman.</p>
+                            <h3 id="dashSmTitle" data-i18n="sm_title">Smart Market</h3>
+                            <p id="dashSmDesc" data-i18n="sm_desc">Sell direct to urban clusters. Cut the middleman.</p>
                             <div class="dash-market-avatars">
                                 <span class="dash-avatar">👨‍🌾</span>
                                 <span class="dash-avatar">👩‍🌾</span>
@@ -629,7 +629,7 @@
                             </div>
                             <button class="dash-feature-cta"
                                 onclick="event.stopPropagation(); showSection('marketplace')" id="dashSmBtn">
-                                <i class="fas fa-store"></i> <span id="dashSmCtaLabel">Open Market</span>
+                                <i class="fas fa-store"></i> <span id="dashSmCtaLabel" data-i18n="sm_cta">Open Market</span>
                             </button>
                         </div>
                     </div>
@@ -637,16 +637,16 @@
                     <!-- Hyperlocal Analytics -->
                     <div class="dash-feature-card dash-card-analytics" onclick="showSection('calculator')">
                         <div class="dash-feature-text">
-                            <h3 id="dashHaTitle">Hyperlocal Analytics</h3>
-                            <p id="dashHaDesc">Soil moisture, nutrient levels, and precision weather forecasting for
+                            <h3 id="dashHaTitle" data-i18n="ha_title">Hyperlocal Analytics</h3>
+                            <p id="dashHaDesc" data-i18n="ha_desc">Soil moisture, nutrient levels, and precision weather forecasting for
                                 your specific coordinates.</p>
                             <div class="dash-analytics-stats">
                                 <div class="dash-stat-pill">
-                                    <span class="dash-stat-label" id="dashHaInputLabel">Input Cost</span>
+                                    <span class="dash-stat-label" id="dashHaInputLabel" data-i18n="ha_input_label">Input Cost</span>
                                     <span class="dash-stat-value" id="dashTotalCost">-</span>
                                 </div>
                                 <div class="dash-stat-pill">
-                                    <span class="dash-stat-label" id="dashHaRevenueLabel">Revenue</span>
+                                    <span class="dash-stat-label" id="dashHaRevenueLabel" data-i18n="ha_revenue_label">Revenue</span>
                                     <span class="dash-stat-value" id="dashRevenue">-</span>
                                 </div>
                             </div>
@@ -682,11 +682,11 @@
                     <!-- Quick Links Row -->
                     <div class="dash-feature-card dash-card-schemes" onclick="showSection('schemes')">
                         <div class="dash-feature-text">
-                            <h3><i class="fas fa-landmark"></i> <span id="dashGsTitle">Govt Schemes</span></h3>
-                            <p id="dashGsDesc">Check eligibility for PM-KISAN, PMFBY, and state-specific subsidies.</p>
+                            <h3><i class="fas fa-landmark"></i> <span id="dashGsTitle" data-i18n="gs_title">Govt Schemes</span></h3>
+                            <p id="dashGsDesc" data-i18n="gs_desc">Check eligibility for PM-KISAN, PMFBY, and state-specific subsidies.</p>
                             <button class="dash-feature-cta" onclick="event.stopPropagation(); showSection('schemes')"
                                 id="dashGsBtn">
-                                <i class="fas fa-search"></i> <span id="dashGsCtaLabel">Matchmaker</span>
+                                <i class="fas fa-search"></i> <span id="dashGsCtaLabel" data-i18n="gs_cta">Matchmaker</span>
                             </button>
                         </div>
                     </div>
@@ -695,8 +695,8 @@
                 <!-- ── IMPACT SECTION ── -->
                 <div class="dash-impact-section">
                     <div class="dash-impact-text">
-                        <h2 class="dash-impact-title" id="dashImpactTitle">From Soil to<br>Soul.</h2>
-                        <p class="dash-impact-desc" id="dashImpactDesc">We don't just provide data; we provide a bridge
+                        <h2 class="dash-impact-title" id="dashImpactTitle" data-i18n="impact_title">From Soil to<br>Soul.</h2>
+                        <p class="dash-impact-desc" id="dashImpactDesc" data-i18n="impact_desc">We don't just provide data; we provide a bridge
                             between the
                             hardworking farmer and the conscious consumer. Join an ecosystem that respects the land and
                             rewards the labor.</p>
@@ -704,16 +704,16 @@
                             <div class="dash-impact-stat">
                                 <div class="dash-impact-stat-icon"><i class="fas fa-leaf"></i></div>
                                 <div>
-                                    <strong id="dashImpactStat1Title">Sustainability First</strong>
-                                    <p id="dashImpactStat1Desc">Reducing fertilizer waste by 30% through AI precision
+                                    <strong id="dashImpactStat1Title" data-i18n="impact_stat1_title">Sustainability First</strong>
+                                    <p id="dashImpactStat1Desc" data-i18n="impact_stat1_desc">Reducing fertilizer waste by 30% through AI precision
                                     </p>
                                 </div>
                             </div>
                             <div class="dash-impact-stat">
                                 <div class="dash-impact-stat-icon"><i class="fas fa-rupee-sign"></i></div>
                                 <div>
-                                    <strong id="dashImpactStat2Title">Fair Pricing</strong>
-                                    <p id="dashImpactStat2Desc">Direct distribution ensures farmers get 85% of retail
+                                    <strong id="dashImpactStat2Title" data-i18n="impact_stat2_title">Fair Pricing</strong>
+                                    <p id="dashImpactStat2Desc" data-i18n="impact_stat2_desc">Direct distribution ensures farmers get 85% of retail
                                         price</p>
                                 </div>
                             </div>
@@ -728,15 +728,15 @@
                 <!-- ── QUICK TIPS & SESSION (existing) ── -->
                 <div class="card dash-tips-card">
                     <div class="card-header"><i class="fas fa-lightbulb"></i>
-                        <h2>Quick Tips for Today</h2>
+                        <h2 data-i18n="quick_tips">Quick Tips for Today</h2>
                     </div>
                     <div id="dashboardTips">
-                        <p><strong><i class="fas fa-check-circle" style="color: var(--success);"></i> Morning:</strong>
+                        <p data-i18n="tip_morning"><strong><i class="fas fa-check-circle" style="color: var(--success);"></i> Morning:</strong>
                             Best time for watering - early morning reduces evaporation.</p>
-                        <p style="margin-top: var(--spacing-sm);"><strong><i class="fas fa-check-circle"
+                        <p style="margin-top: var(--spacing-sm);" data-i18n="tip_afternoon"><strong><i class="fas fa-check-circle"
                                     style="color: var(--success);"></i> Afternoon:</strong> Inspect crops for pests
                             during warm hours.</p>
-                        <p style="margin-top: var(--spacing-sm);"><strong><i class="fas fa-check-circle"
+                        <p style="margin-top: var(--spacing-sm);" data-i18n="tip_evening"><strong><i class="fas fa-check-circle"
                                     style="color: var(--success);"></i> Evening:</strong> Apply fertilizers in cool
                             evening for better absorption.</p>
                     </div>
@@ -812,19 +812,19 @@
             <!-- ROLE PICKER POPUP -->
             <div class="role-picker-overlay" id="rolePickerOverlay">
                 <div class="role-picker-card">
-                    <div class="role-picker-badge"><i class="fas fa-landmark"></i> Digital Agri-India Portal</div>
-                    <h2 class="role-picker-title">Welcome to the Marketplace</h2>
-                    <p class="role-picker-sub">Please select your role to continue</p>
+                    <div class="role-picker-badge"><i class="fas fa-landmark"></i> <span data-i18n="digital_agri_portal">Digital Agri-India Portal</span></div>
+                    <h2 class="role-picker-title" data-i18n="welcome_marketplace">Welcome to the Marketplace</h2>
+                    <p class="role-picker-sub" data-i18n="select_role_continue">Please select your role to continue</p>
                     <div class="role-picker-options">
                         <button class="role-option-btn" onclick="selectMarketplaceRole('buyer')">
                             <div class="role-icon buyer-icon"><i class="fas fa-shopping-basket"></i></div>
-                            <div class="role-label">I am a Buyer</div>
-                            <div class="role-desc">Browse &amp; contact farmers directly</div>
+                            <div class="role-label" data-i18n="i_am_buyer">I am a Buyer</div>
+                            <div class="role-desc" data-i18n="browse_contact_farmers">Browse &amp; contact farmers directly</div>
                         </button>
                         <button class="role-option-btn" onclick="selectMarketplaceRole('farmer')">
                             <div class="role-icon farmer-icon"><i class="fas fa-tractor"></i></div>
-                            <div class="role-label">I am a Farmer</div>
-                            <div class="role-desc">List your produce &amp; manage listings</div>
+                            <div class="role-label" data-i18n="i_am_farmer">I am a Farmer</div>
+                            <div class="role-desc" data-i18n="list_manage_produce">List your produce &amp; manage listings</div>
                         </button>
                     </div>
                 </div>
@@ -840,19 +840,19 @@
                     <div class="marketplace-hero-bg"></div>
                     <div class="marketplace-hero-overlay"></div>
                     <div class="marketplace-hero-content">
-                        <div class="gov-branding-badge"><i class="fas fa-landmark"></i> Digital Agri-India Portal</div>
-                        <h2>Agri-Marketplace</h2>
-                        <p>Empowering Indian Farmers with Direct Trade &amp; Premium Market Access</p>
+                        <div class="gov-branding-badge"><i class="fas fa-landmark"></i> <span data-i18n="digital_agri_portal">Digital Agri-India Portal</span></div>
+                        <h2 data-i18n="agri_marketplace">Agri-Marketplace</h2>
+                        <p data-i18n="marketplace_hero_desc">Empowering Indian Farmers with Direct Trade &amp; Premium Market Access</p>
                     </div>
                 </div>
 
                 <!-- Role Tabs -->
                 <div class="mk-tabs-bar">
                     <button class="mk-tab active" id="tabBuyer" onclick="switchMkTab('buyer')">
-                        <i class="fas fa-shopping-basket"></i> <span id="mkTabBrowseLabel">Browse Market</span>
+                        <i class="fas fa-shopping-basket"></i> <span id="mkTabBrowseLabel" data-i18n="mk_browse">Browse Market</span>
                     </button>
                     <button class="mk-tab" id="tabFarmer" onclick="switchMkTab('farmer')">
-                        <i class="fas fa-tractor"></i> <span id="mkTabSellLabel">Sell Produce</span>
+                        <i class="fas fa-tractor"></i> <span id="mkTabSellLabel" data-i18n="mk_sell">Sell Produce</span>
                     </button>
                     <div class="mk-tabs-right">
                         <button class="cart-icon-btn" onclick="openCartDrawer()" id="cartBtn">
@@ -860,10 +860,10 @@
                             <span class="cart-badge" id="cartBadge" style="display:none;">0</span>
                         </button>
                         <div class="mk-role-badge" id="mkRoleBadge">
-                            <i class="fas fa-user-circle"></i> <span id="mkRoleLabel">Buyer</span>
+                            <i class="fas fa-user-circle"></i> <span id="mkRoleLabel" data-i18n="mk_role_buyer">Buyer</span>
                         </div>
                         <button class="mk-switch-role-btn" onclick="switchRole()" id="mkSwitchRoleBtn">
-                            <i class="fas fa-exchange-alt"></i> <span id="mkSwitchRoleLabel">Switch Role</span>
+                            <i class="fas fa-exchange-alt"></i> <span id="mkSwitchRoleLabel" data-i18n="mk_switch_role">Switch Role</span>
                         </button>
                     </div>
                 </div>
@@ -875,6 +875,7 @@
                             <div class="search-wrapper">
                                 <i class="fas fa-search"></i>
                                 <input type="text" id="marketplaceSearch"
+                                    data-i18n="mk_search_placeholder"
                                     placeholder="Search crops, farmers or regions..."
                                     onkeyup="searchMarketplace(this.value)">
                             </div>
@@ -889,13 +890,14 @@
                     <div class="farmer-tab-layout">
                         <div class="farmer-form-panel">
                             <div class="farmer-form-header">
-                                <i class="fas fa-plus-circle"></i> <span id="mkAddListingTitle">Add New Listing</span>
+                                <i class="fas fa-plus-circle"></i> <span id="mkAddListingTitle" data-i18n="mk_add_listing">Add New Listing</span>
                             </div>
                             <form id="farmerSellForm" onsubmit="handleSellSubmit(event)" class="farmer-sell-form">
                                 <div class="sell-form-row">
                                     <div class="sell-form-group" style="flex: 1;">
-                                        <label id="mkLabelProductName">Product Name</label>
+                                        <label id="mkLabelProductName" data-i18n="mk_product_name">Product Name</label>
                                         <input list="cropNamesList" name="name" id="sellProductName" required
+                                            data-i18n="mk_crop_placeholder"
                                             placeholder="Type or select a crop..." oninput="updateSellProductImage()"
                                             autocomplete="off">
                                         <datalist id="cropNamesList">
@@ -912,33 +914,33 @@
                                 </div>
                                 <div class="sell-form-row">
                                     <div class="sell-form-group">
-                                        <label id="mkLabelCategory">Category</label>
+                                        <label id="mkLabelCategory" data-i18n="mk_category">Category</label>
                                         <select name="category" id="mkSelectCategory" required>
-                                            <option value="vegetables" id="optVeg">Vegetables</option>
-                                            <option value="fruits" id="optFruits">Fruits</option>
-                                            <option value="grains" id="optGrains">Grains &amp; Pulses</option>
-                                            <option value="seeds" id="optSeeds">Seeds &amp; Fertilizers</option>
-                                            <option value="machinery" id="optMachinery">Machinery</option>
+                                            <option value="vegetables" id="optVeg" data-i18n="mk_cat_veg">Vegetables</option>
+                                            <option value="fruits" id="optFruits" data-i18n="mk_cat_fruit">Fruits</option>
+                                            <option value="grains" id="optGrains" data-i18n="mk_cat_grain">Grains &amp; Pulses</option>
+                                            <option value="seeds" id="optSeeds" data-i18n="mk_cat_seed">Seeds &amp; Fertilizers</option>
+                                            <option value="machinery" id="optMachinery" data-i18n="mk_cat_machinery">Machinery</option>
                                         </select>
                                     </div>
                                     <div class="sell-form-group">
-                                        <label id="mkLabelPrice">Price (Rs.)</label>
+                                        <label id="mkLabelPrice" data-i18n="mk_price">Price (Rs.)</label>
                                         <input type="number" name="price" placeholder="e.g. 65" id="mkInputPrice"
                                             required min="1">
                                     </div>
                                 </div>
                                 <div class="sell-form-row">
                                     <div class="sell-form-group">
-                                        <label id="mkLabelUnit">Unit</label>
+                                        <label id="mkLabelUnit" data-i18n="mk_unit">Unit</label>
                                         <select name="unit" id="mkSelectUnit">
-                                            <option value="kg" id="unitKg">Per kg</option>
-                                            <option value="quintal" id="unitQuintal">Per quintal</option>
-                                            <option value="piece" id="unitPiece">Per piece</option>
-                                            <option value="ton" id="unitTon">Per ton</option>
+                                            <option value="kg" id="unitKg" data-i18n="unit_kg">Per kg</option>
+                                            <option value="quintal" id="unitQuintal" data-i18n="unit_quintal">Per quintal</option>
+                                            <option value="piece" id="unitPiece" data-i18n="unit_piece">Per piece</option>
+                                            <option value="ton" id="unitTon" data-i18n="unit_ton">Per ton</option>
                                         </select>
                                     </div>
                                     <div class="sell-form-group">
-                                        <label id="mkLabelQuantity">Quantity</label>
+                                        <label id="mkLabelQuantity" data-i18n="mk_quantity">Quantity</label>
                                         <input type="text" name="quantity" placeholder="e.g. 500 kg"
                                             id="mkInputQuantity" required>
                                     </div>
@@ -1512,36 +1514,36 @@
         </button>
         <div class="card">
             <div class="card-header"><i class="fas fa-seedling"></i>
-                <h2>Crop Information</h2>
+                <h2 data-i18n="crop_info_label">Crop Information</h2>
             </div>
-            <p style="margin-bottom: var(--spacing-md); color: var(--text-muted);">Search for any crop to see
+            <p style="margin-bottom: var(--spacing-md); color: var(--text-muted);" data-i18n="crop_search_desc">Search for any crop to see
                 detailed farming recommendations from the global database.</p>
 
             <div class="crop-controls">
                 <div class="search-box">
                     <i class="fas fa-search"></i>
-                    <input type="text" id="cropSearchInput" placeholder="Search crops (e.g., Tomato, Rice...)"
+                    <input type="text" id="cropSearchInput" data-i18n="crop_search_placeholder" placeholder="Search crops (e.g., Tomato, Rice...)"
                         oninput="debounceSearch()">
                 </div>
                 <div class="category-filters">
-                    <button class="filter-btn active" data-category="all" onclick="filterCrops('all')">All</button>
-                    <button class="filter-btn" data-category="cereal" onclick="filterCrops('cereal')">Cereal</button>
+                    <button class="filter-btn active" data-category="all" onclick="filterCrops('all')" data-i18n="cat_all">All</button>
+                    <button class="filter-btn" data-category="cereal" onclick="filterCrops('cereal')" data-i18n="cat_cereal">Cereal</button>
                     <button class="filter-btn" data-category="vegetable"
-                        onclick="filterCrops('vegetable')">Vegetable</button>
-                    <button class="filter-btn" data-category="fruit" onclick="filterCrops('fruit')">Fruit</button>
-                    <button class="filter-btn" data-category="oilseed" onclick="filterCrops('oilseed')">Oilseed</button>
+                        onclick="filterCrops('vegetable')" data-i18n="cat_vegetable">Vegetable</button>
+                    <button class="filter-btn" data-category="fruit" onclick="filterCrops('fruit')" data-i18n="cat_fruit">Fruit</button>
+                    <button class="filter-btn" data-category="oilseed" onclick="filterCrops('oilseed')" data-i18n="cat_oilseed">Oilseed</button>
                 </div>
             </div>
 
             <div id="cropLoading" class="hidden">
                 <div class="spinner"></div>
-                <p class="text-center">Searching crop database...</p>
+                <p class="text-center" data-i18n="searching_crops">Searching crop database...</p>
             </div>
 
             <div id="cropEmptyState" class="hidden">
                 <div class="empty-state">
                     <i class="fas fa-search"></i>
-                    <p>No crops found matching your search. Try a different name or category.</p>
+                    <p data-i18n="no_crops_found">No crops found matching your search. Try a different name or category.</p>
                 </div>
             </div>
 
@@ -1580,19 +1582,19 @@
                     </div>
                     <div class="info-item"><i class="fas fa-clock"></i>
                         <div class="info-content">
-                            <h4>Total Duration</h4>
+                            <h4 data-i18n="total_duration">Total Duration</h4>
                             <p id="cropDuration">-</p>
                         </div>
                     </div>
                     <div class="info-item"><i class="fas fa-tint"></i>
                         <div class="info-content">
-                            <h4>Water Requirement</h4>
+                            <h4 data-i18n="water_requirement">Water Requirement</h4>
                             <p id="cropWatering">-</p>
                         </div>
                     </div>
                     <div class="info-item"><i class="fas fa-calendar-alt"></i>
                         <div class="info-content">
-                            <h4>Harvesting Period</h4>
+                            <h4 data-i18n="harvesting_period">Harvesting Period</h4>
                             <p id="cropHarvesting">-</p>
                         </div>
                     </div>
@@ -1603,7 +1605,7 @@
                     style="display:none; margin-top:1.5rem; padding:1.2rem 1.5rem; background:linear-gradient(135deg, rgba(0,168,255,0.08), rgba(0,100,200,0.05)); border-radius:12px; border-left:4px solid var(--primary);">
                     <div
                         style="font-size:0.75rem; color:var(--primary); font-weight:700; margin-bottom:10px; text-transform:uppercase; letter-spacing:0.5px;">
-                        <i class="fas fa-robot"></i> AI Growing Insights
+                        <i class="fas fa-robot"></i> <span data-i18n="ai_insights">AI Growing Insights</span>
                     </div>
                     <div id="cropAIText" style="font-size:0.875rem; color:var(--text-primary); line-height:1.7;">
                         <span style="color:var(--text-muted);"><i class="fas fa-spinner fa-spin"></i> Generating
@@ -1613,9 +1615,9 @@
 
                 <div class="mt-lg" style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap;">
                     <button class="btn btn-primary btn-lg" onclick="showSection('roadmap')"><i class="fas fa-road"></i>
-                        View Roadmap</button>
+                        <span data-i18n="view_roadmap_btn">View Roadmap</span></button>
                     <button class="btn btn-secondary btn-lg" onclick="showSection('calculator')"><i
-                            class="fas fa-calculator"></i> Calculate Costs</button>
+                            class="fas fa-calculator"></i> <span data-i18n="calculate_costs_btn">Calculate Costs</span></button>
                 </div>
             </div>
         </div>
@@ -1629,11 +1631,11 @@
         <div class="grid grid-2">
             <div class="card">
                 <div class="card-header"><i class="fas fa-calculator"></i>
-                    <h2>Seed & Fertilizer Cost Calculator</h2>
+                    <h2 data-i18n="cost_calculator">Seed & Fertilizer Cost Calculator</h2>
                 </div>
                 <p style="margin-bottom: var(--spacing-md); color: var(--text-muted);"><i
-                        class="fas fa-info-circle"></i> Only seed and fertilizer costs. Labour, equipment NOT
-                    included.</p>
+                        class="fas fa-info-circle"></i> <span data-i18n="cost_note">Only seed and fertilizer costs. Labour, equipment NOT
+                    included.</span></p>
 
                 <div class="form-group">
                     <label><i class="fas fa-leaf"></i> Select Crop</label>
@@ -1889,35 +1891,35 @@
     <nav class="mobile-bottom-nav" style="display: none;">
         <button onclick="showSection('dashboard')" id="bottomNavDashboard">
             <i class="fas fa-home"></i>
-            <span>Home</span>
+            <span data-i18n="nav_home">Home</span>
         </button>
         <button onclick="showSection('weather')" id="bottomNavWeather">
             <i class="fas fa-cloud-sun"></i>
-            <span>Weather</span>
+            <span data-i18n="nav_weather">Weather</span>
         </button>
         <button onclick="showSection('marketplace')" id="bottomNavMarket">
             <i class="fas fa-store"></i>
-            <span>Market</span>
+            <span data-i18n="nav_market">Market</span>
         </button>
         <button onclick="showAboutPage()" id="bottomNavAbout">
             <i class="fas fa-info-circle"></i>
-            <span>About</span>
+            <span data-i18n="nav_about">About</span>
         </button>
         <button onclick="showSection('crops')" id="bottomNavCrops">
             <i class="fas fa-seedling"></i>
-            <span>Crops</span>
+            <span data-i18n="nav_crops">Crops</span>
         </button>
         <button onclick="showSection('wiki')" id="bottomNavWiki">
             <i class="fas fa-book-medical"></i>
-            <span>Wiki</span>
+            <span data-i18n="nav_wiki">Wiki</span>
         </button>
         <button onclick="openDailyQuiz()" id="bottomNavQuiz">
             <i class="fas fa-brain"></i>
-            <span>Quiz</span>
+            <span data-i18n="nav_quiz">Quiz</span>
         </button>
         <button onclick="showSection('calculator')" id="bottomNavCalc">
             <i class="fas fa-calculator"></i>
-            <span>Calc</span>
+            <span data-i18n="nav_calc">Calc</span>
         </button>
     </nav>
 
@@ -2072,14 +2074,14 @@
                 </div>
             </div>
             <div class="quiz-body">
-                <h3 class="quiz-question" id="qm-question">Loading question...</h3>
+                <h3 class="quiz-question" id="qm-question" data-i18n="quiz_loading_q">Loading question...</h3>
                 <div class="quiz-options" id="qm-options">
                     <!-- Options injected via JS -->
                 </div>
 
                 <div class="quiz-footer" id="qm-footer">
                     <div class="quiz-explanation" id="qm-explanation-text"></div>
-                    <button class="btn btn-primary quiz-btn-close" onclick="closeQuizModal()">Awesome, Got It!</button>
+                    <button class="btn btn-primary quiz-btn-close" onclick="closeQuizModal()" data-i18n="gami_got_it">Awesome, Got It!</button>
                 </div>
                 <!-- Leaderboard section (shown after answering) -->
                 <div class="quiz-leaderboard" id="qm-leaderboard" style="display:none;"></div>
